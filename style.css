@@ -89,3 +89,17 @@ footer {
   color: #6b7280;
   font-size: 14px;
 }
+button {
+  margin-bottom: 20px;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+body.sombre {
+  background-color: #111827;
+  color: white;
+}
+
+body.sombre .carte {
+  background-color: #1f2937;
+}
