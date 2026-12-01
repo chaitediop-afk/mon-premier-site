@@ -51,3 +51,12 @@ boutonMoins.addEventListener("click", function () {
     affichage.textContent = total;
   }
 });
+const formulaire = document.querySelector("#formulaire");
+const nom = document.querySelector("#nom");
+const confirmation = document.querySelector("#confirmation");
+
+formulaire.addEventListener("submit", function (event) {
+  event.preventDefault();
+  confirmation.textContent = "Merci " + nom.value + " ! (message de test, non envoyé)";
+  formulaire.reset();
+});
