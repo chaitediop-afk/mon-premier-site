@@ -60,3 +60,20 @@ formulaire.addEventListener("submit", function (event) {
   confirmation.textContent = "Merci " + nom.value + " ! (message de test, non envoyé)";
   formulaire.reset();
 });
+// Jeu : deviner le nombre
+const secret = Math.floor(Math.random() * 10) + 1;
+const champ = document.querySelector("#essai");
+const boutonDeviner = document.querySelector("#bouton-deviner");
+const resultat = document.querySelector("#resultat");
+
+boutonDeviner.addEventListener("click", function () {
+  const choix = Number(champ.value);
+
+  if (choix === secret) {
+    resultat.textContent = "Gagné ! 🎉";
+  } else if (choix < secret) {
+    resultat.textContent = "Plus grand !";
+  } else {
+    resultat.textContent = "Plus petit !";
+  }
+});
